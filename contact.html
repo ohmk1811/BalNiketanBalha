@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Bal Niketan Balha, Supaul</title>
+  <meta name="description" content="Contact Bal Niketan Balha, Supaul. Address, phone numbers, and enquiry form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="topstrip">
+    <div class="container">
+      <span><i class="fa-solid fa-phone"></i> +91 99731 92798 &nbsp;|&nbsp; +91 91530 29892</span>
+      <span><span class="badge">BSEB</span> &nbsp;Affiliated School &nbsp;·&nbsp; Pre-Nursery to Class 8</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <svg class="logo" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#1f3d2b" stroke="#c9a24e" stroke-width="2"/>
+          <path d="M10 31 C16 27, 22 27, 24 31 C26 27, 32 27, 38 31 L38 17 C32 14, 26 14, 24 18 C22 14, 16 14, 10 17 Z" fill="#faf6ec"/>
+          <path d="M24 18 L24 31" stroke="#c9a24e" stroke-width="1.4"/>
+          <path d="M24 9 C24 9, 21.5 11.6, 21.5 14 C21.5 15.6, 22.7 16.7, 24 17.2 C25.3 16.7, 26.5 15.6, 26.5 14 C26.5 11.6, 24 9, 24 9 Z" fill="#c9a24e"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Bal Niketan Balha</span>
+          <span class="brand-tag">Supaul · Est. by BNEWTS</span>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span></button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="admissions.html" class="nav-cta desktop-only">Admissions Open <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Get in Touch</span>
+      <h1>We’d love to hear from you.</h1>
+      <p>For admission enquiries, school visits or any general question - reach out by phone or send us a message. Our team will respond at the earliest.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info fade-in">
+          <h3>School Office</h3>
+          <p style="color:var(--muted);">Open Monday – Saturday, 8:00 AM to 2:00 PM</p>
+
+          <div class="contact-row">
+            <div class="ico"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="lbl">Address</div>
+              <div class="val">Bal Niketan Balha,<br/>Ward No. 09, Balha,<br/>Supaul, Bihar</div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="ico"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="lbl">Phone</div>
+              <div class="val">
+                <a href="tel:+919973192798">+91 99731 92798</a><br/>
+                <a href="tel:+919153029892">+91 91530 29892</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="ico"><i class="fa-solid fa-user-tie"></i></div>
+            <div>
+              <div class="lbl">Secretary &amp; Owner</div>
+              <div class="val">Santosh Kumar Jha</div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="ico"><i class="fa-solid fa-building-columns"></i></div>
+            <div>
+              <div class="lbl">Trust</div>
+              <div class="val">Bal Niketan Educational<br/>Welfare Trust &amp; Society</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form fade-in">
+          <h3 style="margin-top:0;">Send an Enquiry</h3>
+          <p style="color:var(--muted);">Fill out the form below and we will get in touch with you.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Parent / Guardian Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email (optional)</label>
+                <input type="email" id="email" name="email" />
+              </div>
+              <div class="form-group">
+                <label for="class">Class of interest</label>
+                <select id="class" name="class">
+                  <option value="">Select a class</option>
+                  <option>Pre-Nursery</option>
+                  <option>Nursery</option>
+                  <option>LKG</option>
+                  <option>UKG</option>
+                  <option>Class 1</option>
+                  <option>Class 2</option>
+                  <option>Class 3</option>
+                  <option>Class 4</option>
+                  <option>Class 5</option>
+                  <option>Class 6</option>
+                  <option>Class 7</option>
+                  <option>Class 8</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="msg">Message</label>
+              <textarea id="msg" name="msg" placeholder="Tell us a little about your enquiry..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Enquiry <i class="fa-solid fa-paper-plane"></i></button>
+            <div id="form-msg" class="fee-note" style="display:none; margin-top:18px;"></div>
+          </form>
+        </div>
+
+      </div>
+
+      
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid-foot">
+        <div>
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <svg class="logo" width="42" height="42" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="24" r="22" fill="#1f3d2b" stroke="#c9a24e" stroke-width="2"/>
+              <path d="M10 31 C16 27, 22 27, 24 31 C26 27, 32 27, 38 31 L38 17 C32 14, 26 14, 24 18 C22 14, 16 14, 10 17 Z" fill="#faf6ec"/>
+              <path d="M24 18 L24 31" stroke="#c9a24e" stroke-width="1.4"/>
+              <path d="M24 9 C24 9, 21.5 11.6, 21.5 14 C21.5 15.6, 22.7 16.7, 24 17.2 C25.3 16.7, 26.5 15.6, 26.5 14 C26.5 11.6, 24 9, 24 9 Z" fill="#c9a24e"/>
+            </svg>
+            <span><span class="brand-name">Bal Niketan Balha</span><br/><span class="brand-tag">BSEB Affiliated School, Supaul</span></span>
+          </div>
+          <p style="font-size:.9rem;">Run by Bal Niketan Educational Welfare Trust &amp; Society - committed to quality education for every child in our community.</p>
+        </div>
+        <div><h4>Quick Links</h4><ul>
+          <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div><h4>Contact</h4><ul>
+          <li>Ward No. 09, Balha,</li><li>Supaul, Bihar</li>
+          <li><a href="tel:+919973192798">+91 99731 92798</a></li>
+          <li><a href="tel:+919153029892">+91 91530 29892</a></li>
+        </ul></div>
+        <div><h4>Trust</h4><ul>
+          <li>Bal Niketan Educational</li><li>Welfare Trust &amp; Society</li>
+          <li><strong style="color:var(--cream);">Santosh Kumar Jha</strong></li>
+          <li>Secretary &amp; Owner</li>
+        </ul></div>
+      </div>
+      <div class="copy">
+        <span>© <span id="year"></span> Bal Niketan Balha, Supaul. All rights reserved.</span>
+        <span>Designed with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
